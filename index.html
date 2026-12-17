@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d0d12">
+<title>Peti wird 60 🎂</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --void:#0d0d12;
+    --panel:#17171f;
+    --neon:#ff3d7a;
+    --neon2:#4de3ff;
+    --gold:#ffcf5c;
+    --text:#f2f0f4;
+    --muted:#8b8896;
+    --line: rgba(242,240,244,0.08);
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0;
+    min-height:100vh;
+    background:
+      radial-gradient(ellipse 700px 500px at 20% -10%, rgba(255,61,122,0.18), transparent 60%),
+      radial-gradient(ellipse 700px 500px at 90% 10%, rgba(77,227,255,0.14), transparent 60%),
+      var(--void);
+    background-attachment:fixed;
+    color:var(--text);
+    font-family:'Space Grotesk', sans-serif;
+    padding:32px 16px 48px;
+  }
+  .wrap{ max-width:1000px; margin:0 auto; }
+  .eyebrow{ font-size:0.75rem; letter-spacing:0.22em; text-transform:uppercase; color:var(--muted); text-align:center; margin-bottom:10px; }
+  h1{
+    font-family:'Bebas Neue', sans-serif; font-size:clamp(3rem, 11vw, 5.4rem); line-height:0.95; text-align:center; margin:0 0 6px; letter-spacing:0.02em;
+    background:linear-gradient(100deg, var(--neon), var(--gold) 55%, var(--neon2)); -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .sub{ text-align:center; color:var(--muted); font-size:0.98rem; margin:0 0 22px; }
+  .candles{ display:flex; justify-content:center; gap:14px; margin:0 0 26px; font-size:1.5rem; }
+  .candles span{ animation:flicker 1.6s ease-in-out infinite; filter:drop-shadow(0 0 6px rgba(255,207,92,0.55)); }
+  .candles span:nth-child(2){ animation-delay:0.3s; } .candles span:nth-child(3){ animation-delay:0.6s; }
+  .candles span:nth-child(4){ animation-delay:0.9s; } .candles span:nth-child(5){ animation-delay:1.2s; }
+  @keyframes flicker{ 0%, 100%{ transform:scale(1) rotate(0deg); opacity:0.85; } 50%{ transform:scale(1.15) rotate(-4deg); opacity:1; } }
+  @media (prefers-reduced-motion: reduce){ .candles span{ animation:none; } }
+
+  /* Die zwei Haupt-Buttons für Gäste */
+  .guest{ display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:12px; margin:0 0 26px; }
+  .guest a{
+    display:flex; align-items:center; gap:14px; padding:18px; border-radius:16px; text-decoration:none; color:#1a0510; font-weight:700;
+    background:linear-gradient(100deg, var(--neon), #ff6f3d); box-shadow:0 10px 28px rgba(255,61,122,0.28);
+  }
+  .guest a.alt{ background:linear-gradient(100deg, var(--neon2), #7cf0c5); box-shadow:0 10px 28px rgba(77,227,255,0.22); }
+  .guest a .ic{ font-size:2rem; line-height:1; }
+  .guest a b{ display:block; font-size:1.15rem; }
+  .guest a small{ display:block; font-weight:500; opacity:0.75; margin-top:2px; }
+
+  h2.sec{ font-family:'Bebas Neue', sans-serif; font-size:1.3rem; letter-spacing:0.14em; color:var(--muted); margin:0 0 10px; font-weight:400; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px; }
+  .panel{ background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:18px 16px; box-shadow:0 20px 60px rgba(0,0,0,0.4); }
+  .panel h3{ font-family:'Bebas Neue', sans-serif; font-size:1.9rem; letter-spacing:0.02em; margin:0 0 2px; }
+  .panel .folder{ font-family:ui-monospace, Consolas, monospace; font-size:0.75rem; color:var(--muted); margin-bottom:12px; }
+  .links{ display:flex; flex-direction:column; gap:8px; }
+  a.btn{
+    display:block; padding:12px 14px; border-radius:12px; text-decoration:none; background:rgba(255,255,255,0.03); color:var(--text);
+    border:1px solid var(--line); transition:transform 0.12s ease, border-color 0.12s ease;
+  }
+  a.btn:hover{ border-color:var(--neon2); }
+  a.btn:active{ transform:scale(0.98); }
+  a:focus-visible{ outline:2px solid var(--neon2); outline-offset:2px; }
+  a.btn .label{ display:block; font-weight:600; }
+  a.btn .hint{ display:block; font-size:0.78rem; opacity:0.7; margin-top:2px; }
+  a.btn.main{ border-color:rgba(255,207,92,0.35); background:rgba(255,207,92,0.06); }
+  .help{ border-color:rgba(255,61,122,0.35); }
+  footer{ text-align:center; margin-top:26px; font-size:0.78rem; color:var(--muted); opacity:0.6; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="eyebrow">Heute Abend</div>
+  <h1>Peti wird 60</h1>
+  <p class="sub">Alles für die Party auf einen Blick 🎂</p>
+
+  <div class="candles" aria-hidden="true">
+    <span>🎂</span><span>🎉</span><span>🎵</span><span>🎈</span><span>🎂</span>
+  </div>
+
+  <div class="guest">
+    <a href="wunschliste/playlist.html"><span class="ic">🎶</span><span><b>Song wünschen</b><small>Deinen Wunsch-Song eintragen</small></span></a>
+    <a class="alt" href="abend/mitspielen.html"><span class="ic">📱</span><span><b>Mitspielen</b><small>Spiel-Code vom Beamer eingeben</small></span></a>
+  </div>
+
+  <h2 class="sec">Alle Bereiche</h2>
+  <div class="grid">
+    <section class="panel">
+      <h3>🎶 Wunschliste</h3>
+      <div class="folder">Ordner wunschliste</div>
+      <div class="links">
+        <a class="btn main" href="wunschliste/index.html"><span class="label">🏠 Start Wunschliste</span><span class="hint">Einstieg für die Gäste</span></a>
+        <a class="btn" href="wunschliste/playlist.html"><span class="label">🎶 Song eintragen</span><span class="hint">Für alle Gäste</span></a>
+        <a class="btn" href="wunschliste/admin.html"><span class="label">🎂 Admin-Ansicht</span><span class="hint">Alle Wünsche · Code nötig</span></a>
+        <a class="btn" href="wunschliste/anzeige.html"><span class="label">📺 Jetzt läuft</span><span class="hint">Für Beamer oder Fernseher, mit Spotify</span></a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>🎲 Party-Spiele</h3>
+      <div class="folder">Ordner abend</div>
+      <div class="links">
+        <a class="btn main" href="abend/index.html"><span class="label">🏠 Start Spiele</span><span class="hint">Übersicht der Spiele-Seiten</span></a>
+        <a class="btn" href="abend/mitspielen.html"><span class="label">📱 Mitspielen</span><span class="hint">Für die Handys der Gäste · Spiel-Code nötig</span></a>
+        <a class="btn" href="abend/beamer.html"><span class="label">📺 Spiele-Beamer</span><span class="hint">Auf dem Laptop am Beamer</span></a>
+        <a class="btn" href="abend/regie.html"><span class="label">🎛️ Regie</span><span class="hint">Spielleitung · Code nötig</span></a>
+        <a class="btn" href="abend/drucken.html"><span class="label">🖨️ Druckvorlagen</span><span class="hint">Bingo, Aushang, Karten, Urkunden</span></a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>✨ Lightshow</h3>
+      <div class="folder">Ordner tools</div>
+      <div class="links">
+        <a class="btn main" href="tools/index.html"><span class="label">🏠 Start Lightshow</span><span class="hint">Key und Raum eingeben</span></a>
+        <a class="btn" href="tools/ls.html"><span class="label">✨ Show</span><span class="hint">Auf dem Laptop am Beamer</span></a>
+        <a class="btn" href="tools/remote.html"><span class="label">📱 Fernbedienung</span><span class="hint">Am Handy · am besten über den Link von der Lightshow-Startseite</span></a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>❓ Hilfe</h3>
+      <div class="folder">Ordner faq</div>
+      <div class="links">
+        <a class="btn main help" href="faq/index.html"><span class="label">❓ Hilfe &amp; FAQ</span><span class="hint">So funktioniert alles</span></a>
+        <a class="btn" href="faq/index.html#ablauf"><span class="label">✅ Ablauf am Partyabend</span><span class="hint">Checkliste zum Abhaken</span></a>
+        <a class="btn" href="faq/index.html#mitspielen"><span class="label">📱 Hilfe für Gäste</span><span class="hint">Mitspielen, Duelle, Grüße</span></a>
+        <a class="btn" href="faq/index.html#regie"><span class="label">🎛️ Hilfe für die Spielleitung</span><span class="hint">Alle Spiele in der Regie erklärt</span></a>
+      </div>
+    </section>
+  </div>
+
+  <footer>Peti wird 60 · peti60-birthday2026.github.io</footer>
+</div>
+
+</body>
+</html>
